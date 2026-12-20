@@ -1,0 +1,12 @@
+.content {
+    max-width:  800px;
+    margin: 0px auto;
+}
+
+img {
+    max-width: 100%;
+}
+
+p, ul, ol, blockquote {
+    margin: 60px auto;
+}
