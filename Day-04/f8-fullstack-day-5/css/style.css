@@ -1,42 +1,98 @@
  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: sans-serif;
-    font-size: 20px;
- }
- body {
-    background-color: #5b84eb;
- }
- .nav-list > ul {
-    list-style: none;
-    display: flex;
-    padding-left: 50px;
-    background-color: #3b62c4;
- }
- .nav-list > ul a {
-    text-decoration: none;
-    color: white;
-    padding: 25px;
-    display: block;
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: sans-serif;
  }
 
- .nav-list > ul a:hover {
-    background-color: white;
-    color:black;
+ /* MENU */
+ body .nav-list {
+     background-color: #5b84eb;
+     font-size: 20px;
+ }
+
+ .nav-list>ul {
+     list-style: none;
+     display: flex;
+     padding-left: 50px;
+     background-color: #3b62c4;
+ }
+
+ .nav-list>ul a {
+     text-decoration: none;
+     color: white;
+     padding: 25px;
+     display: block;
+ }
+
+ .nav-list>ul a:hover {
+     background-color: white;
+     color: black;
  }
 
  .nav-sublist {
-    position: relativ;
+     position: relative;
  }
- .nav-sublist > ul {
-    position: absolute;
-    padding-left: 0px;
-    list-style: none;
-    
- }
- .nav-sublist ul a {
-    background-color: white;
-    color:black;
 
+ .nav-sublist>ul {
+     position: absolute;
+     padding-left: 0px;
+     list-style: none;
+ }
+
+ .nav-sublist ul a {
+     background-color: white;
+     color: black;
+ }
+
+
+ /* CV */
+ .background {
+     background-color: #9c7172;
+     padding-top: 0px;
+     display: flex;
+     flex-direction: column;
+ }
+
+ .cv {
+     width: 828px;
+     background-color: white;
+     margin: 33px 226px 0px;
+     border: solid 1px #6f7074;
+     padding: 44px 54px 5px;
+     font-size: 13px;
+ }
+
+ .cv ul {
+     padding-left: 40px;
+ }
+
+ .work-experience {
+     padding-top: 30px;
+     padding-bottom: 20px;
+ }
+
+ .work-experience li {
+     line-height: 1.5;
+ }
+
+ .work-experience h2 {
+     padding-bottom: 5px;
+     border-bottom: solid 2px #000;
+ }
+
+ .work-experience h2,
+ h3 {
+     font-size: 14px;
+ }
+
+ .job-header {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 18px 0px
+ }
+
+ .job-header span {
+     padding-right: 0px;
  }
