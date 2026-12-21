@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <form action="">
+        <!------------------------ Display Name ------------------------>
+        <label>
+            <span>Display Name</span>
+            <input type="text" name="display-name">
+        </label>
+        <!------------------------ Email ------------------------>
+        <label>
+            <span>Email</span>
+            <input type="email" name="email">
+        </label>
+        <!------------------------ Phone ------------------------>
+        <label>
+            <span>Phone Number</span>
+            <input type="tel" name="phone-number">
+        </label>
+        <!------------------------ Password ------------------------>
+        <label>
+            <span>Password</span>
+            <input type="password" name="password">
+        </label>
+
+        <label>
+            <span>Confirm Password</span>
+            <input type="password" name="confirm-password">
+        </label>
+        <!------------------------ Gender ------------------------>
+        <div class="gender">
+            <p>Gender</p>
+            <label>
+                <input type="radio" name="Gender" value="male">
+                Male
+            </label>
+            <label>
+                <input type="radio" name="Gender" value="female">
+                Female
+            </label>
+            <label>
+                <input type="radio" name="Gender" value="other">
+                Other
+            </label>
+        </div>
+        <!------------------------ Date of birth ------------------------>
+        <label>
+            <span>Date of Birth</span>
+            <input type="date" name="date-of-birth">
+        </label>
+        <!------------------------ Address ------------------------>
+        <label>
+            <span>Address</span>
+            <input type="text" name="address">
+        </label>
+        <!------------------------ Avatar ------------------------>
+        <label>
+            <span>Profile Picture (Avatar)</span>
+            <input type="file" hidden name="avatar" accept="image/*">
+            <img src="./img/img-avatar-placeholder.png" alt="Avatar placeholder">
+        </label>
+        <!------------------------ Gender ------------------------>
+        <div>
+            <p>Communication Preferences</p>
+            <label>
+                <input type="checkbox" name="comm_pref" value="email">
+                Email
+            </label>
+            <label>
+                <input type="checkbox" name="comm_pref" value="sms">
+                SMS
+            </label>
+            <label>
+                <input type="checkbox" name="comm_pref" value="phone">
+                Phone
+            </label>
+        </div>
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+
+</html>
